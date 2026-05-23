@@ -1,0 +1,62 @@
+@page {
+  size: A4;
+  margin: 18mm 16mm;
+}
+
+html, body {
+  font-family: "Noto Sans CJK SC", "Noto Sans CJK", "Source Han Sans SC",
+               "WenQuanYi Micro Hei", "PingFang SC", "Microsoft YaHei",
+               "DejaVu Sans", sans-serif;
+  font-size: 10.8pt;
+  line-height: 1.65;
+  color: #111;
+}
+
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+h1 { font-size: 20pt; margin: 0 0 8mm 0; }
+h2 { font-size: 15pt; margin-top: 8mm; }
+h3 { font-size: 12.5pt; margin-top: 5mm; }
+
+code, pre {
+  font-family: "JetBrains Mono", "Fira Code", "SF Mono", "Menlo",
+               "DejaVu Sans Mono", monospace;
+  font-size: 9.5pt;
+}
+pre {
+  background: #f6f8fa;
+  padding: 10px 12px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+blockquote {
+  margin: 0.8em 0;
+  padding: 0.2em 0.8em;
+  border-left: 3px solid #d0d7de;
+  color: #333;
+  background: #fafbfc;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  border: 1px solid #d0d7de;
+  padding: 6px 8px;
+  vertical-align: top;
+}
+th { background: #f6f8fa; }
+
+nav#TOC ul { padding-left: 1.2em; }
+nav#TOC li { margin: 0.15em 0; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 4mm auto;
+  page-break-inside: avoid;
+}
+
